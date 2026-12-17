@@ -1,0 +1,11 @@
+basic_colors = ["red", "blue","yellow", "brown", "green"]
+comp_colors = ["green", "yellow","navy blue"]
+
+#difference
+difference = []
+
+for color in basic_colors:
+    if color not in comp_colors:
+        difference.append(color)
+
+print(difference)
